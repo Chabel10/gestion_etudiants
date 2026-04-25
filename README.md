@@ -13,7 +13,7 @@ Mini application web de gestion des étudiants — HTML, CSS, JavaScript, PHP, M
 
 ### 1. Cloner le projet
 ```bash
-git clone https://github.com/TON_USER/gestion_etudiants.git
+    git clone https://github.com/chabel10/gestion_etudiants.git
 cd gestion_etudiants
 ```
 
@@ -66,7 +66,7 @@ git add .
 git commit -m "init: structure du projet"
 
 # Lier GitHub
-git remote add origin https://github.com/TON_USER/gestion_etudiants.git
+git remote add origin https://github.com/Chabel10/gestion_etudiants.git
 git push -u origin main
 
 # Créer la branche de développement
